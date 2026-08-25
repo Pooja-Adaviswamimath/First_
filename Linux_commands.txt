@@ -1,0 +1,6 @@
+pwd --> Shows current working directory.
+mkdir --> To create/make new directory.
+cd --> Change directory.
+ls --> Lists out all the directories.
+touch --> To create an empty file.
+nano --> To edit the file.
